@@ -1,0 +1,90 @@
+LE CODEX — V1.0.0
+Module indépendant de Foundry VTT 14
+Journal de campagne immersif, quelle que soit l'identité de votre univers.
+====================================================================
+
+PREMIÈRE VERSION 1.0 — 1er janvier 2027
+
+Cette version reprend le moteur et l'interface de la V0.9.0, dont le test
+dans Foundry a été validé par LittleBigDaddy. La V1.0.0 est une version de
+consolidation : pas de nouvelle fonctionnalité ni de migration de données.
+Les identifiants du module et des données, règles de publication,
+autorisations, projections et formats JSON sont inchangés.
+
+INSTALLATION / MISE À JOUR MANUELLE — AUCUN COMPTE GITHUB NÉCESSAIRE
+
+1. Sauvegarder le monde (une copie de test est recommandée) et, en cas
+   de mise à jour, sauvegarder l'ancien dossier le-codex.
+2. Fermer le Codex, attendre la fin d'une écriture, fermer les clients
+   puis arrêter Foundry.
+3. Repérer le dossier de données de Foundry (User Data Path). Sous
+   Windows : généralement %LOCALAPPDATA%\FoundryVTT\Data.
+4. Décompresser l'archive et placer le dossier le-codex dans Data/modules.
+   Pour une mise à jour, remplacer uniquement ce dossier.
+   Le résultat doit être : Data/modules/le-codex/module.json
+   et non Data/modules/le-codex/le-codex/module.json.
+5. Relancer Foundry. Ouvrir le monde, puis Paramètres > Gérer les modules.
+   Activer Le Codex et enregistrer, si le module n'est pas déjà actif.
+6. Ouvrir le Codex via Journaux > Ouvrir le Codex, l'outil livre du
+   groupe de contrôle des tokens, ou Alt + Maj + C.
+7. Le MJ ouvre la bibliothèque, vérifie ses données, puis les joueurs
+   rechargent leur session et ouvrent leur propre Codex.
+   Le titre et le pied de fenêtre indiquent V1.0.0.
+
+IMPORTANT — NE SUPPRIMER AUCUN JOURNAL TECHNIQUE
+
+Les données de campagne restent dans le monde et ne font pas partie
+du dossier de programme. Les réglages locaux restent dans le navigateur.
+Ne pas effacer les journaux ou dossiers techniques [Codex], ni exécuter
+la vieille macro complète en parallèle. Le Registre des Contrats V1.12
+reste facultatif et indépendant du module.
+
+FONCTIONS
+
+- Accueil personnalisable et bibliothèque avec catégories et sous-catégories
+  imbriquées ; recherche et bandeaux illustrés.
+- Fiches et quêtes principales/annexes ; détails MJ privés, découvertes.
+- Association aux sources natives du monde et aux compendiums ; publication
+  sélective dans le Codex ou importation native pour les types pris en charge.
+- Cartographie avec repères associés, chronologies et réseaux de relations.
+- Gestion en masse et archives JSON de campagne.
+- Carnet joueur : favoris, nouveautés, notes personnelles et partage volontaire.
+- Dix thèmes intégrés, profils personnalisés, recadrage des images,
+  matières, cadres, polices, animations et dispositions indépendantes.
+- Langue de l'interface : français par défaut, English en deuxième
+  position, dans Thème > Apparence.
+
+AUTORISATIONS ET SAUVEGARDES
+
+Le MJ contrôle la publication et les découvertes. Dans le cas d'une
+association ordinaire, vérifier aussi les permissions natives (Observateur).
+Pour une projection sélective de compendium, vérifier les éléments approuvés.
+Une publication Codex ne modifie pas automatiquement les droits de la source.
+Utiliser un véritable compte joueur pour vérifier la visibilité.
+
+Les archives JSON peuvent contenir des secrets MJ : ne pas les distribuer
+aux joueurs. Elles ne remplacent pas une sauvegarde complète du monde.
+Les notes personnelles et profils d'apparence sont locaux au navigateur.
+Le partage de notes fonctionne via un MJ autorisé et connecté.
+
+DOCUMENTATION
+
+docs/Guide_utilisation_Le_Codex_V1.0.0.pdf : guide français.
+README.md : présentation et installation (FR/EN).
+CHANGELOG.md : notes de version.
+NOTICE.md : crédits et informations sur la licence.
+CONTRIBUTING.md : règles de contribution.
+
+COMPATIBILITÉ ET LIMITES
+
+Foundry VTT 14, cible du développement 14.371. Les essais précédents
+du projet ont porté sur plusieurs systèmes de jeu ; leurs champs natifs
+diffèrent et la compatibilité universelle n'est pas garantie.
+La première traduction anglaise couvre les principaux libellés, mais
+certains messages techniques/dynamiques et les textes natifs peuvent
+rester en français ou dans la langue du système. Aucun texte de campagne
+n'est traduit automatiquement.
+Licence : PolyForm Noncommercial 1.0.0 (LICENSE et NOTICE.md).
+Créateur : LittleBigDaddy, développement assisté par IA.
+Aucun calendrier de mises à jour garanti. Installation manuelle tant que
+le manifeste public et le téléchargement hébergé ne sont pas configurés.

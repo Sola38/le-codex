@@ -1,0 +1,12 @@
+{
+  "LECODEX": {
+    "Open":"Open Le Codex",
+    "OpenHint":"Open the campaign library.",
+    "OpenError":"Could not open Le Codex.",
+    "NotReady":"Wait until the world is fully loaded.",
+    "AutoRefresh":"Automatic Codex refresh",
+    "AutoRefreshHint":"Refresh the open window after a document changes, once editing is complete.",
+    "ContractBridge":"Automatically associate contracts",
+    "ContractBridgeHint":"Import opt-in contracts on GM open or refresh. Turning this off keeps existing associations."
+  }
+}

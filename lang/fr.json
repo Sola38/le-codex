@@ -1,0 +1,12 @@
+{
+  "LECODEX": {
+    "Open":"Ouvrir le Codex",
+    "OpenHint":"Ouvre la bibliothèque de campagne.",
+    "OpenError":"Impossible d’ouvrir le Codex.",
+    "NotReady":"Attends le chargement complet du monde.",
+    "AutoRefresh":"Actualisation automatique du Codex",
+    "AutoRefreshHint":"Actualise la fenêtre ouverte après un changement de document. Attend la fin des modifications en cours.",
+    "ContractBridge":"Association automatique des contrats",
+    "ContractBridgeHint":"Intègre les contrats explicitement classés dans le Registre lors de l'ouverture ou d'une actualisation MJ. Désactiver cette option conserve les associations existantes."
+  }
+}
