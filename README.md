@@ -22,6 +22,16 @@ engagement de maintenance ni calendrier garanti.
 - Personnalisez l'interface et laissez chaque joueur gérer son carnet.
 - Archivez la campagne au format JSON (ne remplace pas une sauvegarde Foundry).
 
+### Installation via Foundry (après publication de la release)
+
+Dans la configuration de Foundry, ouvrez Modules complémentaires > Installer un module, puis collez cette URL de manifeste :
+
+```text
+https://github.com/Sola38/le-codex/releases/latest/download/module.json
+```
+
+Le lien ne fonctionnera que lorsque le dépôt et la release seront publics.
+
 ### Installation manuelle
 
 Sauvegardez le monde, arrêtez Foundry, décompressez l'archive et placez le
@@ -43,6 +53,10 @@ An immersive campaign journal for Foundry VTT 14. Organize lore and quests,
 reveal discoveries, connect entries with maps, timelines and relationship
 graphs, and give players a personal notebook. Native game documents remain
 the source for gameplay. Each user can select their own visual theme.
+
+### Install through Foundry (once the public release is available)
+
+Paste the manifest URL above into the Add-on Modules > Install Module dialog.
 
 ### Manual installation
 
@@ -66,8 +80,7 @@ player session; campaign archives can contain GM-only information.
 ## Version and distribution
 
 Version 1.0.0 consolidates the user-tested 0.9.0 engine without gameplay,
-permission or storage-schema changes. Manual installation only until a hosted
-manifest is configured.
+permission or storage-schema changes. Hosted installation requires a public repository and published release.
 
 ## Licence / License
 

@@ -32,5 +32,9 @@
   ],
   "license": "LICENSE",
   "readme": "README.md",
-  "changelog": "CHANGELOG.md"
+  "changelog": "CHANGELOG.md",
+  "url": "https://github.com/Sola38/le-codex",
+  "bugs": "https://github.com/Sola38/le-codex/issues",
+  "manifest": "https://github.com/Sola38/le-codex/releases/latest/download/module.json",
+  "download": "https://github.com/Sola38/le-codex/releases/download/v1.0.0/Le_Codex_V1.0.0_Release.zip"
 }

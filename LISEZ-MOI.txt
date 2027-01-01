@@ -87,4 +87,5 @@ n'est traduit automatiquement.
 Licence : PolyForm Noncommercial 1.0.0 (LICENSE et NOTICE.md).
 Créateur : LittleBigDaddy, développement assisté par IA.
 Aucun calendrier de mises à jour garanti. Installation manuelle tant que
-le manifeste public et le téléchargement hébergé ne sont pas configurés.
+la release GitHub doit être publique pour que le manifeste fonctionne :
+https://github.com/Sola38/le-codex/releases/latest/download/module.json
